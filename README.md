@@ -41,7 +41,7 @@ Windows therefore shows *"Windows protected your PC"* on first run. To proceed:
 Every release ships `SHA256SUMS.txt`. In PowerShell:
 
 ```powershell
-Get-FileHash .\VideoSplitJoiner-v1.0.0-setup.exe -Algorithm SHA256
+Get-FileHash .\VideoSplitJoiner-v1.1.0-setup.exe -Algorithm SHA256
 ```
 
 Compare the result against the matching line in `SHA256SUMS.txt`.
@@ -66,7 +66,8 @@ Compare the result against the matching line in `SHA256SUMS.txt`.
 Two supported paths:
 
 - **Local (no CI needed):** `release-local` builds the artifacts on the maintainer's machine and
-  publishes them straight to this repo's Releases via the `gh` CLI. This is how `v1.0.0` was cut.
+  publishes them straight to this repo's Releases via the `gh` CLI. This is how every release so far
+  (`v1.0.0`, `v1.1.0`) has been cut.
 - **CI (tag-driven):** pushing a `v*.*.*` tag on the source repo fires its `.github/workflows/release.yml`,
   which builds on a `windows-latest` runner and publishes here.
 
